@@ -18,5 +18,7 @@ message, usually within two days.
 
 [Privacy Policy](privacy) · [Terms of Use](terms)
 
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
+
 The App is a personal diary and does not replace a doctor or a therapist. If you are in
 crisis, call your local emergency number or a crisis line.
