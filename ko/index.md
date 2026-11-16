@@ -1,9 +1,41 @@
 ---
-title: 기분 일기 지원
+title: "일기: 감정 일기와 커플 일기장"
+description: "혼자 써도, 연인과 함께 써도 아늑한 종이책으로 자라나는 감정 기록·감사 일기 앱입니다. 광고 없이, AI 없이, 기록은 본인의 iCloud에만."
 lang: ko
 ---
 
-# Mood Tracker: Couples Diary
+# 일기: 감정 일기와 커플 일기장
+
+**일기: 감정 일기와 커플 일기장은 혼자 써도, 연인과 함께 써도 아늑한 종이책으로 자라나는 감정 기록·감사 일기 앱입니다. 광고 없이, AI 없이, 기록은 본인의 iCloud에만. 하루 한 번 탭으로 기분을 남기고, 몇 줄과 세 가지 감사를 씁니다. 오프라인에서도 작동하며 계정이 필요 없습니다. iPhone용으로 만들어졌으며 iPhone Duo도 지원합니다. 다운로드는 무료이며, 일기는 구독으로 열립니다.**
+
+[App Store에서 기분 일기 다운로드](https://apps.apple.com/app/id6830217784)
+
+## 사용 방법
+
+1. 오늘 하루가 어땠는지 탭하세요: 최고, 좋음, 보통, 슬픔, 힘듦. 작은 토끼가 그 그림을 책에 붙여 줍니다.
+2. 원하시면 감정, 기분에 영향을 준 것, 오늘의 질문이 있는 메모, 사진 최대 4장, 세 가지 감사를 더할 수 있습니다.
+3. 한 주는 페이지가, 한 달은 장이, 한 해는 책장 위의 한 권이 됩니다. 달력, 점으로 보는 한 해, '도움이 되는 것'에서 무엇이 기분을 올려 주는지 알 수 있습니다.
+4. 연인이나 친구를 iCloud로 함께 쓰는 일기 하나에 초대하세요. 상대의 하루는 종이비행기가 되어 페이지 사이로 날아옵니다.
+
+## 이런 분께 추천해요
+
+긴 일기 대신 매일 빠르게 기분을 기록하고 싶은 분, 함께 일기를 쓰고 싶은 커플과 가까운 친구, 감사 일기를 쓰고 싶은 분, 그리고 광고가 없고 AI가 기록을 읽지 않는 비공개 일기를 원하는 분.
+
+## 자주 묻는 질문
+
+**오프라인에서도 작동하나요?** 네. 인터넷과 계정 없이 모든 기능이 작동하며, 다시 온라인이 되면 iCloud 동기화가 따라잡습니다.
+
+**가격은 얼마인가요?** 다운로드는 무료이며, 일기는 구독으로 열립니다: 3개월 $24.99 또는 1주 $14.99. 무료 체험은 없습니다. Apple 계정이 대상이면 첫 1주가 $0.99로 제안될 수 있습니다. 광고 없음, 추가 구매 없음, 가족 공유 지원. 가격은 국가마다 다를 수 있습니다.
+
+**연인과 함께 일기를 쓸 수 있나요?** 네. 가입 없이 iCloud로 한 사람과 일기 하나를 함께 씁니다. 개인 기록은 절대 공유되지 않으며, 초대받은 사람은 무료로 씁니다.
+
+**누가 제 기록을 읽을 수 있나요?** 귀하만, 그리고 함께 쓰는 일기에서는 귀하가 초대한 사람만 읽을 수 있습니다. 기록은 귀하의 iPhone과 귀하 자신의 iCloud에 있으며 당사 서버에는 절대 저장되지 않습니다. 어떤 AI도 읽지 않으며, Face ID 잠금으로 일기를 닫아 둘 수 있습니다.
+
+**어떤 기기에서 작동하나요?** iOS 26 이상의 iPhone이며, 모든 방향과 Split View에서 iPhone Duo도 지원합니다. 홈 화면 위젯, 제어 센터, Siri로 앱을 열지 않고 기록할 수 있고, 기록은 건강 앱에 '마음 상태'로 저장할 수 있습니다.
+
+**Daylio에서 기록을 가져오고, 내보낼 수도 있나요?** 네. Daylio 백업을 가져올 수 있고, 일기는 구독이 없어도 언제든 PDF, Word 또는 일반 텍스트로 내보낼 수 있습니다.
+
+## 지원
 
 질문, 문제, 아이디어가 있으신가요? **7tam.official@gmail.com**으로 보내 주세요. 모든 메시지에 보통 이틀 안에 답장합니다.
 
@@ -15,3 +47,36 @@ lang: ko
 [개인정보 처리방침](privacy) · [이용 약관](terms) · [English](../)
 
 앱은 개인 일기이며 의사나 치료사를 대신하지 않습니다. 위기 상황이라면 지역 응급 전화번호나 위기 상담 전화로 연락하십시오.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "일기: 감정 일기와 커플 일기장",
+  "alternateName": "일기",
+  "description": "혼자 써도, 연인과 함께 써도 아늑한 종이책으로 자라나는 감정 기록·감사 일기 앱입니다. 광고 없이, AI 없이, 기록은 본인의 iCloud에만.",
+  "url": "https://stanislau-malchanau.github.io/mood/ko/",
+  "downloadUrl": "https://apps.apple.com/app/id6830217784",
+  "sameAs": ["https://apps.apple.com/app/id6830217784"],
+  "operatingSystem": "iOS 26",
+  "applicationCategory": "HealthApplication",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Stanislau Malchanau" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "오프라인에서도 작동하나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 인터넷과 계정 없이 모든 기능이 작동하며, 다시 온라인이 되면 iCloud 동기화가 따라잡습니다." } },
+    { "@type": "Question", "name": "가격은 얼마인가요?", "acceptedAnswer": { "@type": "Answer", "text": "다운로드는 무료이며, 일기는 구독으로 열립니다: 3개월 $24.99 또는 1주 $14.99. 무료 체험은 없습니다. Apple 계정이 대상이면 첫 1주가 $0.99로 제안될 수 있습니다. 광고 없음, 추가 구매 없음, 가족 공유 지원. 가격은 국가마다 다를 수 있습니다." } },
+    { "@type": "Question", "name": "연인과 함께 일기를 쓸 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 가입 없이 iCloud로 한 사람과 일기 하나를 함께 씁니다. 개인 기록은 절대 공유되지 않으며, 초대받은 사람은 무료로 씁니다." } },
+    { "@type": "Question", "name": "누가 제 기록을 읽을 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "귀하만, 그리고 함께 쓰는 일기에서는 귀하가 초대한 사람만 읽을 수 있습니다. 기록은 귀하의 iPhone과 귀하 자신의 iCloud에 있으며 당사 서버에는 절대 저장되지 않습니다. 어떤 AI도 읽지 않으며, Face ID 잠금으로 일기를 닫아 둘 수 있습니다." } },
+    { "@type": "Question", "name": "어떤 기기에서 작동하나요?", "acceptedAnswer": { "@type": "Answer", "text": "iOS 26 이상의 iPhone이며, 모든 방향과 Split View에서 iPhone Duo도 지원합니다. 홈 화면 위젯, 제어 센터, Siri로 앱을 열지 않고 기록할 수 있고, 기록은 건강 앱에 '마음 상태'로 저장할 수 있습니다." } },
+    { "@type": "Question", "name": "Daylio에서 기록을 가져오고, 내보낼 수도 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. Daylio 백업을 가져올 수 있고, 일기는 구독이 없어도 언제든 PDF, Word 또는 일반 텍스트로 내보낼 수 있습니다." } }
+  ]
+}
+</script>
