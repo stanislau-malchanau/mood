@@ -1,14 +1,14 @@
 ---
-title: Journal Intime & Humeur Couple
+title: Journal Intime: Humeur Du Jour
 description: "Un suivi d'humeur et journal de gratitude qui devient un livre en papier douillet, seul ou en couple. Sans pub, sans IA, les entrées uniquement dans l'iCloud personnel."
 lang: fr
 ---
 
-# Journal Intime & Humeur Couple
+# Journal Intime: Humeur Du Jour
 
-**Journal Intime & Humeur Couple est un suivi d'humeur et journal de gratitude qui devient un livre en papier douillet, seul ou en couple. Sans pub, sans IA, les entrées uniquement dans l'iCloud personnel. Un geste par jour pour l'humeur, quelques lignes et trois gratitudes ; fonctionne hors ligne et sans compte. Conçu pour l'iPhone, y compris l'iPhone Duo. Téléchargement gratuit ; le journal s'ouvre avec un abonnement.**
+**Journal Intime: Humeur Du Jour est un suivi d'humeur et journal de gratitude qui devient un livre en papier douillet, seul ou en couple. Sans pub, sans IA, les entrées uniquement dans l'iCloud personnel. Un geste par jour pour l'humeur, quelques lignes et trois gratitudes ; fonctionne hors ligne et sans compte. Conçu pour l'iPhone, y compris l'iPhone Duo. Téléchargement gratuit ; le journal s'ouvre avec un abonnement.**
 
-[Télécharger Journal Intime & Humeur Couple sur l'App Store](https://apps.apple.com/app/id6830217784)
+[Télécharger Journal Intime: Humeur Du Jour sur l'App Store](https://apps.apple.com/app/id6830217784)
 
 ## Comment ça marche
 
@@ -52,7 +52,7 @@ L'App est un journal personnel et ne remplace pas un médecin ou un thérapeute.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Journal Intime & Humeur Couple",
+  "name": "Journal Intime: Humeur Du Jour",
   "alternateName": "Journal",
   "description": "Un suivi d'humeur et journal de gratitude qui devient un livre en papier douillet, seul ou en couple. Sans pub, sans IA, les entrées uniquement dans l'iCloud personnel.",
   "url": "https://stanislau-malchanau.github.io/mood/fr/",
