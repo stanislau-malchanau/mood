@@ -1,12 +1,12 @@
 ---
-title: "日記：心情日記與感恩日記"
+title: "交換日記：心情日記與感恩日記"
 description: "一款心情記錄與感恩日記 App，獨自記錄或與另一半共寫，都會長成一本溫暖的紙本書。沒有廣告，沒有 AI，記錄只保存在自己的 iCloud 中。"
 lang: zh-Hant
 ---
 
-# 日記：心情日記與感恩日記
+# 交換日記：心情日記與感恩日記
 
-**日記：心情日記與感恩日記是一款心情記錄與感恩日記 App，獨自記錄或與另一半共寫，都會長成一本溫暖的紙本書。沒有廣告，沒有 AI，記錄只保存在自己的 iCloud 中。每天輕點一下記錄心情，寫幾行字和三件感恩的事；離線也能用，不需要帳號。為 iPhone 打造，也支援 iPhone Duo。免費下載，日記透過訂閱開啟。**
+**交換日記：心情日記與感恩日記是一款心情記錄與感恩日記 App，獨自記錄或與另一半共寫，都會長成一本溫暖的紙本書。沒有廣告，沒有 AI，記錄只保存在自己的 iCloud 中。每天輕點一下記錄心情，寫幾行字和三件感恩的事；離線也能用，不需要帳號。為 iPhone 打造，也支援 iPhone Duo。免費下載，日記透過訂閱開啟。**
 
 [在 App Store 下載心情日記](https://apps.apple.com/app/id6830217784)
 
@@ -52,7 +52,7 @@ lang: zh-Hant
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "日記：心情日記與感恩日記",
+  "name": "交換日記：心情日記與感恩日記",
   "alternateName": "日記",
   "description": "一款心情記錄與感恩日記 App，獨自記錄或與另一半共寫，都會長成一本溫暖的紙本書。沒有廣告，沒有 AI，記錄只保存在自己的 iCloud 中。",
   "url": "https://stanislau-malchanau.github.io/mood/zh-hant/",
