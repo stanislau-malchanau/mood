@@ -1,14 +1,14 @@
 ---
-title: Diario Personal Y De Ánimo
+title: Diario Personal De Emociones
 description: "Un registro de ánimo y diario de gratitud que crece como un acogedor libro de papel, a solas o en pareja. Sin anuncios, sin IA, las entradas solo en el iCloud propio."
 lang: es
 ---
 
-# Diario Personal Y De Ánimo
+# Diario Personal De Emociones
 
-**Diario Personal Y De Ánimo es un registro de ánimo y diario de gratitud que crece como un acogedor libro de papel, a solas o en pareja. Sin anuncios, sin IA, las entradas solo en el iCloud propio. Un toque al día para el ánimo, unas líneas y tres gratitudes; funciona sin conexión y sin cuenta. Hecho para iPhone, incluido el iPhone Duo. Descarga gratis; el diario se abre con una suscripción.**
+**Diario Personal De Emociones es un registro de ánimo y diario de gratitud que crece como un acogedor libro de papel, a solas o en pareja. Sin anuncios, sin IA, las entradas solo en el iCloud propio. Un toque al día para el ánimo, unas líneas y tres gratitudes; funciona sin conexión y sin cuenta. Hecho para iPhone, incluido el iPhone Duo. Descarga gratis; el diario se abre con una suscripción.**
 
-[Descargar Diario Personal Y De Ánimo en el App Store](https://apps.apple.com/app/id6830217784)
+[Descargar Diario Personal De Emociones en el App Store](https://apps.apple.com/app/id6830217784)
 
 ## Cómo funciona
 
@@ -52,7 +52,7 @@ La App es un diario personal y no sustituye a un médico ni a un terapeuta. Si e
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Diario Personal Y De Ánimo",
+  "name": "Diario Personal De Emociones",
   "alternateName": "Diario",
   "description": "Un registro de ánimo y diario de gratitud que crece como un acogedor libro de papel, a solas o en pareja. Sin anuncios, sin IA, las entradas solo en el iCloud propio.",
   "url": "https://stanislau-malchanau.github.io/mood/es/",
