@@ -1,14 +1,14 @@
 ---
-title: Diário De Humor Do Casal
+title: Diário De Emoções: Humor Casal
 description: "Um registro de humor e diário de gratidão que vira um livro de papel aconchegante, sozinho ou a dois. Sem anúncios, sem IA, seus registros só no seu próprio iCloud."
 lang: pt
 ---
 
-# Diário De Humor Do Casal
+# Diário De Emoções: Humor Casal
 
-**Diário De Humor Do Casal é um registro de humor e diário de gratidão que vira um livro de papel aconchegante, sozinho ou a dois. Sem anúncios, sem IA, seus registros só no seu próprio iCloud. Um toque por dia para o humor, algumas linhas e três gratidões; funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
+**Diário De Emoções: Humor Casal é um registro de humor e diário de gratidão que vira um livro de papel aconchegante, sozinho ou a dois. Sem anúncios, sem IA, seus registros só no seu próprio iCloud. Um toque por dia para o humor, algumas linhas e três gratidões; funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
 
-[Baixar Diário De Humor Do Casal na App Store](https://apps.apple.com/app/id6830217784)
+[Baixar Diário De Emoções: Humor Casal na App Store](https://apps.apple.com/app/id6830217784)
 
 ## Como funciona
 
@@ -52,7 +52,7 @@ O App é um diário pessoal e não substitui um médico ou um terapeuta. Se voc�
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Diário De Humor Do Casal",
+  "name": "Diário De Emoções: Humor Casal",
   "alternateName": "Diário",
   "description": "Um registro de humor e diário de gratidão que vira um livro de papel aconchegante, sozinho ou a dois. Sem anúncios, sem IA, seus registros só no seu próprio iCloud.",
   "url": "https://stanislau-malchanau.github.io/mood/pt/",
