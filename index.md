@@ -1,11 +1,11 @@
 ---
-title: "Mood Tracker: Couples Diary"
+title: "Couples Journal: Mood Diary"
 description: "A mood tracker and gratitude journal that grows into a cozy paper book, alone or with your partner. No ads, no AI, your entries only in your own iCloud."
 ---
 
-# Mood Tracker: Couples Diary
+# Couples Journal: Mood Diary
 
-**Mood Tracker: Couples Diary is a mood tracker and gratitude journal that grows into a cozy paper book, alone or with your partner. No ads, no AI, your entries only in your own iCloud. One tap a day for your mood, a few lines and three gratitudes; it works offline and needs no account. Made for iPhone, including iPhone Duo. Free to download; the diary opens with a subscription.**
+**Couples Journal: Mood Diary is a mood tracker and gratitude journal that grows into a cozy paper book, alone or with your partner. No ads, no AI, your entries only in your own iCloud. One tap a day for your mood, a few lines and three gratitudes; it works offline and needs no account. Made for iPhone, including iPhone Duo. Free to download; the diary opens with a subscription.**
 
 [Download Mood Diary on the App Store](https://apps.apple.com/app/id6830217784)
 
@@ -59,8 +59,8 @@ crisis, call your local emergency number or a crisis line.
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Mood Tracker: Couples Diary",
-  "alternateName": "Mood Diary",
+  "name": "Couples Journal: Mood Diary",
+  "alternateName": ["Mood Diary", "Mood Tracker: Diary With Lock"],
   "description": "A mood tracker and gratitude journal that grows into a cozy paper book, alone or with your partner. No ads, no AI, your entries only in your own iCloud.",
   "url": "https://stanislau-malchanau.github.io/mood/",
   "downloadUrl": "https://apps.apple.com/app/id6830217784",
